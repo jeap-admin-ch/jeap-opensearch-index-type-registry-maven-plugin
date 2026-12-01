@@ -8,9 +8,9 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [3.52.0] - 2026-12-01
 
 ### Changed
-
 - Update parent from 12.0.0 to 12.0.1
 - Publish releases to Maven Central again
+- update jeap-opensearch-index-type from 1.69.0 to 1.70.0
 
 ## [3.51.0] - 2026-11-25
 
