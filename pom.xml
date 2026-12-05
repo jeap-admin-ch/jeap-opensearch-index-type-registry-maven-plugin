@@ -37,7 +37,7 @@
 
     <properties>
         <maven.javadoc.skip>false</maven.javadoc.skip>
-        <jeap-opensearch-index-type.version>1.72.0</jeap-opensearch-index-type.version>
+        <jeap-opensearch-index-type.version>1.73.0</jeap-opensearch-index-type.version>
     </properties>
 
     <dependencyManagement>
